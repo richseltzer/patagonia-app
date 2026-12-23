@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Patagonia">
+<meta name="theme-color" content="#17414f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<title>Trip</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1 id="title">Trip</h1><div id="clock"></div></header>
+<main id="main"></main>
+<nav>
+  <button data-tab="today">Today</button>
+  <button data-tab="days">Days</button>
+  <button data-tab="docs">Tickets</button>
+  <button data-tab="pack">Lists</button>
+  <button data-tab="more">More</button>
+</nav>
+<div id="viewer" hidden><button id="close">Close</button><div id="pages"></div></div>
+<script src="app.js"></script>
+</body>
+</html>

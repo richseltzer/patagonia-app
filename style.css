@@ -1,0 +1,28 @@
+:root{--bg:#f3f1ec;--card:#fff;--ink:#1d2327;--muted:#5d676d;--brand:#17414f;--warn:#fff0c9}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.4 -apple-system,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{position:sticky;top:0;background:var(--brand);color:#fff;padding:calc(env(safe-area-inset-top) + 10px) 16px 10px}
+h1{font-size:19px;margin:0}#clock{font-size:13px;opacity:.85}
+main{padding:12px 12px calc(env(safe-area-inset-bottom) + 90px)}
+h2{font-size:15px;margin:18px 4px 8px;color:var(--muted)}
+.card{background:var(--card);border-radius:14px;padding:14px;margin-bottom:10px}
+.card h3{margin:2px 0 6px;font-size:18px}
+.next{border:2px solid var(--brand)}
+.when{color:var(--muted);font-size:14px}
+.alert{background:var(--warn);border-radius:12px;padding:12px;margin-bottom:10px;font-weight:600}
+button,.file{font:inherit;border:0;border-radius:10px;padding:11px 14px;background:#e3e8ea;color:var(--ink)}
+.primary{background:var(--brand);color:#fff;width:100%;margin-top:8px;font-weight:600}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.note{white-space:pre-wrap;border-left:3px solid var(--brand);padding-left:8px;margin-top:8px}
+textarea,input[type=text],input[type=datetime-local],input[type=time],input[type=number]{font:inherit;width:100%;padding:9px;border:1px solid #bbb;border-radius:8px;margin-top:4px;background:#fff;color:#000}
+label.check{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid #eee;align-items:flex-start}
+label.check input{width:22px;height:22px;flex:none}
+.done{color:var(--muted);text-decoration:line-through}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid #ccc;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;background:none;border-radius:0;font-size:14px;padding:14px 0;color:var(--muted)}
+nav button.on{color:var(--brand);font-weight:700}
+#viewer{position:fixed;inset:0;background:#000;z-index:5;overflow:auto;padding:calc(env(safe-area-inset-top) + 60px) 0 40px}
+#viewer[hidden]{display:none}
+#viewer img{display:block;width:100%;margin:0 0 8px;background:#fff}
+#viewer img.zoom{width:250%}
+#close{position:fixed;top:calc(env(safe-area-inset-top) + 8px);right:10px;z-index:6;background:#fff}
